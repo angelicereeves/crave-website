@@ -2,7 +2,8 @@ import "./globals.css";
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
-import BirthdayConfetti from "@/components/BirthdayConfetti";
+import type { ReactNode } from "react";
+import ChristmasSurprise from "@/components/ChristmasSurprise";
 
 export const metadata: Metadata = {
   title: "Crave | Nutrition & Health Drink Cafe",
@@ -13,14 +14,13 @@ export const metadata: Metadata = {
 export default function RootLayout({
   children,
 }: {
-  children: React.ReactNode;
+  children: ReactNode;
 }) {
   return (
     <html lang="en">
       <body className="min-h-screen text-slate-900 antialiased">
-        
-        <BirthdayConfetti />
-          {children}
+        {/* Seasonal Christmas Animation */}
+        <ChristmasSurprise />
 
         {/* Top Navbar */}
         <header className="sticky top-0 z-50 border-b border-purple-300/40 bg-purple-100/80 backdrop-blur">
@@ -41,31 +41,33 @@ export default function RootLayout({
               <Link href="/" className="hover:text-emerald-600 transition">
                 Home
               </Link>
+
               <Link href="/menu" className="hover:text-emerald-600 transition">
                 Menu
               </Link>
+
               <Link href="/gallery" className="hover:text-emerald-600 transition">
-              Gallery
+                Gallery
               </Link>
 
               <Link href="/about" className="hover:text-emerald-600 transition">
                 About
               </Link>
+
               <Link href="/contact" className="hover:text-emerald-600 transition">
                 Contact
               </Link>
 
-              {/* Text to Order (placeholder number) */}
+              {/* Text to Order */}
               <a
                 href="sms:+19165382378?&body=Hi! I’d like to place an order."
-
                 className="ml-2 inline-flex items-center justify-center rounded-2xl bg-emerald-500 px-5 py-3 text-sm font-bold text-purple-900 shadow-lg transition hover:bg-emerald-400"
               >
                 Text to Order
               </a>
             </nav>
 
-            {/* Mobile hamburger */}
+            {/* Mobile Hamburger */}
             <div className="md:hidden">
               <details className="relative">
                 <summary className="list-none cursor-pointer rounded-2xl border border-purple-200 bg-white px-4 py-2 text-sm font-semibold text-purple-900 shadow-sm">
@@ -77,9 +79,11 @@ export default function RootLayout({
                     <Link href="/" className="px-4 py-3 hover:bg-purple-50">
                       Home
                     </Link>
+
                     <Link href="/menu" className="px-4 py-3 hover:bg-purple-50">
                       Menu
                     </Link>
+
                     <Link href="/gallery" className="px-4 py-3 hover:bg-purple-50">
                       Gallery
                     </Link>
@@ -87,10 +91,8 @@ export default function RootLayout({
                     <Link href="/about" className="px-4 py-3 hover:bg-purple-50">
                       About
                     </Link>
-                    <Link
-                      href="/contact"
-                      className="px-4 py-3 hover:bg-purple-50"
-                    >
+
+                    <Link href="/contact" className="px-4 py-3 hover:bg-purple-50">
                       Contact
                     </Link>
 
@@ -98,7 +100,6 @@ export default function RootLayout({
 
                     <a
                       href="sms:+19165382378?&body=Hi! I’d like to place an order."
-
                       className="px-4 py-3 text-emerald-700 hover:bg-emerald-50"
                     >
                       Text to Order
@@ -110,9 +111,7 @@ export default function RootLayout({
           </div>
         </header>
 
-        
-
-        {/* Global background */}
+        {/* Global Background */}
         <main className="bg-gradient-to-b from-purple-50 via-white to-emerald-50">
           {children}
         </main>

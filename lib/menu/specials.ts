@@ -3,227 +3,131 @@ import type { MenuCategory } from "./types";
 export const specials: MenuCategory = {
   id: "monthly-specials",
   title: "Monthly Specials",
-  subtitle: "November Specials — limited-time favorites.",
+  subtitle: "December & Winter Specials — limited-time favorites.",
 
   items: [
     // =========================
-    // 🍁 NOVEMBER SPECIALS — SHAKES
+    // 🎄 DECEMBER SPECIALS — REFRESHERS
     // =========================
     {
-      name: "Pumpkin Caramel Brownie",
+      name: "Christmas Colada",
       description:
-        "Pumpkin spice, chocolate, and Dutch chocolate protein, chocolate chips, caramel drizzle, pumpkin drizzle.",
-      tags: ["Shake", "November"],
+        "Tropical B12, original tea, piña colada, watermelon, mango aloe.",
+      tags: ["Tea", "Refresher", "December"],
     },
     {
-      name: "Blackberry Cobbler",
+      name: "Frosted Lemonade",
       description:
-        "Vanilla, French vanilla protein, frozen blackberries, graham crackers.",
-      tags: ["Shake", "November"],
+        "Lemon lime B12, lemon tea, lemonade, blue raspberry, cranberry aloe.",
+      tags: ["Tea", "Refresher", "December"],
     },
     {
-      name: "Salted Peppermint Pretzel",
+      name: "Grinch",
       description:
-        "Vanilla, French vanilla protein, peppermint extract, chocolate drizzle, peppermint flakes, pretzels.",
-      tags: ["Shake", "November"],
+        "Lemon lime B12, lemon tea, green apple, cucumber lime, cranberry aloe.",
+      tags: ["Tea", "Refresher", "December"],
     },
     {
-      name: "White Chocolate Maple",
+      name: "Santa Baby",
       description:
-        "Vanilla, French vanilla, maple extract, white chocolate chips, caramel drizzle.",
-      tags: ["Shake", "November"],
+        "Pomegranate B12, raspberry tea, tropical fruit, mango aloe.",
+      tags: ["Tea", "Refresher", "December"],
+    },
+    {
+      name: "Naughty or Nice",
+      description:
+        "Orange B12, cinnamon tea, hot tamale, cherry lime, mango aloe.",
+      tags: ["Tea", "Refresher", "December"],
     },
 
     // =========================
-    // 🍁 NOVEMBER SPECIALS — TEAS
+    // 🎄 DECEMBER SPECIALS — SHAKES
     // =========================
     {
-      name: "Harvest Punch",
+      name: "Christmas Crack",
       description:
-        "Peach tea, tropical fruit, piña colada, orange pineapple, pomegranate B12, mango aloe.",
-      tags: ["Tea", "Refresher", "November"],
+        "Praline protein, chocolate protein, vanilla protein, SF caramel, Himalayan salt, toffee.",
+      tags: ["Shake", "December"],
     },
     {
-      name: "Cranberry Sangria",
+      name: "Moose Tracks",
       description:
-        "Raspberry tea, cranberry, passion fruit, strawberry, orange B12, cranberry aloe.",
-      tags: ["Tea", "Refresher", "November"],
+        "Chocolate protein, Dutch chocolate protein, peanut cookie protein, peanut butter, chocolate chips, SF dark chocolate rim.",
+      tags: ["Shake", "December"],
     },
     {
-      name: "Spiced Candy Apple",
+      name: "Eggnog",
       description:
-        "Chai tea, pomegranate, green apple, lemon lime B12, cranberry aloe.",
-      tags: ["Tea", "Refresher", "November"],
-    },
-    {
-      name: "Peach Crisp",
-      description:
-        "Peach tea, peach, raspberry, tropical B12, mango aloe.",
-      tags: ["Tea", "Refresher", "November"],
+        "Vanilla protein, praline protein, nutmeg, cinnamon, SF eggnog powder, SF caramel rim.",
+      tags: ["Shake", "December"],
     },
 
     // =========================
-    // 🦃 THANKSGIVING SPECIALS — TEAS
+    // ❄️ WINTER SPECIALS — TEAS
     // =========================
     {
-      name: "Cranberry Jam",
+      name: "Mistletoe",
       description:
-        "Raspberry tea, pomegranate, cranberry, piña colada, cranberry aloe, pomegranate B12.",
-      tags: ["Tea", "Refresher", "Thanksgiving", "November"],
+        "Lemon lime B12, lemon tea, green apple, cherry lime, cranberry aloe.",
+      tags: ["Tea", "Refresher", "Winter", "December"],
     },
     {
-      name: "Black Friday",
+      name: "Polar Ice",
       description:
-        "Raspberry tea, cherry, grape, strawberry, blue raspberry, cranberry aloe, pomegranate B12.",
-      tags: ["Tea", "Refresher", "Thanksgiving", "November"],
+        "Pomegranate B12, raspberry tea, blue raspberry, blue blast, cranberry aloe.",
+      tags: ["Tea", "Refresher", "Winter", "December"],
     },
     {
-      name: "Bonfire",
+      name: "The Elf",
       description:
-        "Peach tea, melon, pineapple, tropical fruit, mango aloe, orange B12.",
-      tags: ["Tea", "Refresher", "Thanksgiving", "November"],
+        "Lemon lime B12, lemon tea, pineapple, green apple, cranberry aloe.",
+      tags: ["Tea", "Refresher", "Winter", "December"],
     },
     {
-      name: "Turkey Trot",
+      name: "Jingle Jam",
       description:
-        "Lemon tea, blue blast, green apple, dragonfruit, cranberry aloe, lemon lime B12.",
-      tags: ["Tea", "Refresher", "Thanksgiving", "November"],
+        "Orange B12, peach tea, watermelon, peach, cucumber lime, mango aloe.",
+      tags: ["Tea", "Refresher", "Winter", "December"],
+    },
+    {
+      name: "Snowflake",
+      description:
+        "Tropical B12, original tea, coconut, blue blast, mango aloe.",
+      tags: ["Tea", "Refresher", "Winter", "December"],
     },
 
     // =========================
-    // 🦃 THANKSGIVING SPECIALS — SHAKES
+    // ❄️ WINTER SPECIALS — SHAKES
     // =========================
     {
-      name: "Carrot Cake",
+      name: "Christmas Tree",
       description:
-        "Vanilla, French vanilla protein, graham crackers, coconut flakes, cinnamon.",
-      tags: ["Shake", "Thanksgiving", "November"],
+        "Vanilla, French vanilla, mint protein, mint extract, M&M's, chocolate drizzle.",
+      tags: ["Shake", "Winter", "December"],
     },
     {
-      name: "Pumpkin B-Day Cake",
+      name: "Gingerbread",
       description:
-        "Pumpkin, French vanilla, vanilla protein, pumpkin drizzle, cinnamon, sprinkles.",
-      tags: ["Shake", "Thanksgiving", "November"],
+        "Vanilla protein, dulce protein, cinnamon, SF gingerbread syrup, caramel drizzle, gingerbread cookie.",
+      tags: ["Shake", "Winter", "December"],
     },
     {
-      name: "Apple Pie",
+      name: "Chocolate Peppermint Bark",
       description:
-        "Vanilla, dulce, and praline protein, apple pie spice, graham crackers, caramel drizzle.",
-      tags: ["Shake", "Thanksgiving", "November"],
+        "Chocolate protein, Dutch chocolate protein, peppermint extract, SF chocolate rim, peppermint bark.",
+      tags: ["Shake", "Winter", "December"],
     },
     {
-      name: "PB Cookie Dough",
+      name: "Sugar Cookie",
       description:
-        "Peanut cookie, cookies n cream, vanilla protein, peanut butter, chocolate drizzle, graham cracker, chocolate chips.",
-      tags: ["Shake", "Thanksgiving", "November"],
-    },
-
-    // =========================
-    // 🍁 FALL SPECIALS — TEAS
-    // =========================
-    {
-      name: "Autumn Breeze",
-      description:
-        "Orange B12, raspberry tea, pineapple, cherry lime, mango aloe.",
-      tags: ["Tea", "Refresher", "Fall", "November"],
+        "Vanilla protein, cookies n cream protein, French vanilla protein, graham cracker, holiday sprinkles.",
+      tags: ["Shake", "Winter", "December"],
     },
     {
-      name: "Caramel Apple",
+      name: "Caramel Praline",
       description:
-        "Pomegranate B12, cinnamon tea, green apple, cranberry aloe, sucker.",
-      tags: ["Tea", "Refresher", "Fall", "November"],
-    },
-    {
-      name: "Spiced Sangria",
-      description:
-        "Orange B12, chai tea, blueberry, orange pineapple, mango aloe.",
-      tags: ["Tea", "Refresher", "Fall", "November"],
-    },
-    {
-      name: "Fall-Ada",
-      description:
-        "Tropical B12, peach tea, blackberry, peach, lemonade, cranberry aloe.",
-      tags: ["Tea", "Refresher", "Fall", "November"],
-    },
-    {
-      name: "Sweater Weather",
-      description:
-        "Pomegranate B12, original tea, rainbow candy, blue blast, cranberry aloe.",
-      tags: ["Tea", "Refresher", "Fall", "November"],
-    },
-
-    // =========================
-    // 🍁 FALL SPECIALS — SHAKES
-    // =========================
-    {
-      name: "Pumpkin Banana Bread",
-      description:
-        "Vanilla, banana, pumpkin spice protein, cinnamon, pumpkin spice drizzle.",
-      tags: ["Shake", "Fall", "November"],
-    },
-    {
-      name: "Pumpkin Pie",
-      description:
-        "Vanilla, pumpkin spice protein, graham cracker, pumpkin spice drizzle, cinnamon.",
-      tags: ["Shake", "Fall", "November"],
-    },
-    {
-      name: "PB Smores",
-      description:
-        "Dutch and chocolate protein, marshmallow, sugar-free s'mores syrup, peanut butter, chocolate chips, sugar-free chocolate drizzle, graham cracker.",
-      tags: ["Shake", "Fall", "November"],
-    },
-    {
-      name: "Pumpkin Oreo Crumble",
-      description:
-        "Cookies n cream, vanilla, pumpkin spice, Oreo, sugar-free chocolate and pumpkin drizzle.",
-      tags: ["Shake", "Fall", "November"],
-    },
-    {
-      name: "Pecan Pie",
-      description:
-        "2 dulce, 2 vanilla, pecans, graham cracker, caramel drizzle.",
-      tags: ["Shake", "Fall", "November"],
-    },
-
-    // =========================
-    // ☕ FALL SPECIALS — COFFEE
-    // =========================
-    {
-      name: "Pumpkin Spice Frappe",
-      description:
-        "2 vanilla, 1 cafe latte, 1 pumpkin spice, ground coffee, cinnamon, whipped cream.",
-      tags: ["Coffee", "Frappe", "Fall", "November"],
-    },
-    {
-      name: "Pumpkin Spice Hot/Iced",
-      description:
-        "2 house blend, 1 pumpkin spice, cinnamon, whipped cream.",
-      tags: ["Coffee", "Hot/Iced", "Fall", "November"],
-    },
-    {
-      name: "Hazel Nut Iced Latte",
-      description:
-        "2 house blend, 1 cafe latte, hazelnut sugar-free syrup, whipped cream.",
-      tags: ["Coffee", "Iced", "Fall", "November"],
-    },
-    {
-      name: "Salted Caramel Mocha Frappe",
-      description:
-        "2 cafe latte, 2 chocolate, ground coffee, sugar-free caramel syrup, sugar-free mocha, Himalayan salt, whipped cream.",
-      tags: ["Coffee", "Frappe", "Fall", "November"],
-    },
-    {
-      name: "Salted Caramel Mocha Hot/Iced",
-      description:
-        "2 mocha coffee, 1 cafe latte, sugar-free caramel syrup, Himalayan salt, whipped cream.",
-      tags: ["Coffee", "Hot/Iced", "Fall", "November"],
-    },
-    {
-      name: "Snickerdoodle Latte",
-      description:
-        "Banana caramel, peanut cookie protein, house blend, cinnamon, sugar-free caramel.",
-      tags: ["Coffee", "Latte", "Fall", "November"],
+        "Vanilla, praline protein, almond butter, SF caramel rim, toffee bits.",
+      tags: ["Shake", "Winter", "December"],
     },
   ],
 };
