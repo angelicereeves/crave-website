@@ -12,6 +12,91 @@ export const shakes: MenuCategory = {
   ],
 
   items: [
+
+        // =========================
+    // NEW SHAKES — CHOCOLATE
+    // =========================
+    {
+      name: "Double Chocolate",
+      description:
+        "Chocolate and Dutch chocolate protein base. Topped with chocolate drizzle and chocolate chips.",
+      tags: ["New", "Chocolate"],
+    },
+    {
+      name: "Chocolate Biscoff",
+      description:
+        "Chocolate and cookies & cream protein. Finished with a Biscoff cookie spread rim, chocolate drizzle, and Biscoff cookie crumbles.",
+      tags: ["New", "Chocolate"],
+    },
+    {
+      name: "Chocolate Covered Strawberry",
+      description:
+        "Chocolate and strawberry shortcake protein blended with frozen strawberries.",
+      tags: ["New", "Chocolate"],
+    },
+    {
+      name: "French Silk Pie",
+      description:
+        "Chocolate, French vanilla, and Dutch chocolate protein blended with French vanilla syrup. Finished with a chocolate rim and graham cracker.",
+      tags: ["New", "Chocolate"],
+    },
+    {
+      name: "Deep Fried Oreo",
+      description:
+        "Chocolate, vanilla, and cookies & cream protein. Topped with chocolate drizzle, Oreos, and graham cracker.",
+      tags: ["New", "Chocolate"],
+    },
+    {
+      name: "Chocolate Banana",
+      description:
+        "Dutch chocolate, banana, and chocolate protein. Topped with chocolate drizzle and chocolate chips.",
+      tags: ["New", "Chocolate"],
+    },
+
+    // =========================
+    // NEW SHAKES — PEANUT BUTTER
+    // =========================
+    {
+      name: "PB Cookie Dough",
+      description:
+        "Vanilla, peanut cookie, and cookies & cream protein blended with a scoop of peanut butter. Topped with chocolate drizzle, chocolate chips, and graham cracker.",
+      tags: ["New", "Peanut Butter"],
+    },
+    {
+      name: "PB Toffee Nutella",
+      description:
+        "Vanilla, peanut cookie, and pralines & cream protein blended with a scoop of peanut butter. Finished with a Nutella rim and toffee bits.",
+      tags: ["New", "Peanut Butter"],
+    },
+
+    // =========================
+    // NEW SHAKES — FRUITY
+    // =========================
+    {
+      name: "Strawberry Mango",
+      description:
+        "Vanilla, mango pineapple, and strawberry cheesecake protein blended with frozen strawberries and mango.",
+      tags: ["New", "Fruity"],
+    },
+    {
+      name: "Blueberry Pineapple",
+      description:
+        "Vanilla and French vanilla protein blended with frozen pineapple and blueberries.",
+      tags: ["New", "Fruity"],
+    },
+    {
+      name: "Razz-Matazz",
+      description:
+        "Vanilla and wildberry protein blended with frozen raspberries.",
+      tags: ["New", "Fruity"],
+    },
+    {
+      name: "Mixed Berry",
+      description:
+        "Vanilla, strawberry cheesecake, and wildberry protein blended with frozen blackberries, strawberries, and raspberries.",
+      tags: ["New", "Fruity"],
+    },
+    
     // Coffee
     {
       name: "Oreo Java Chip",
