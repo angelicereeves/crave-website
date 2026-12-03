@@ -25,8 +25,8 @@ const galleryImages: GalleryImage[] = [
   { src: "/gallery/crave16.jpg", alt: "Crave" },
   { src: "/gallery/crave17.jpg", alt: "Crave" },
   { src: "/gallery/crave18.jpg", alt: "Crave" },
-  //{ src: "/gallery/crave19.jpg", alt: "Crave" },
-  //{ src: "/gallery/crave20.jpg", alt: "Crave" },
+  { src: "/gallery/crave19.jpg", alt: "Crave" },
+  { src: "/gallery/crave20.jpg", alt: "Crave" },
 ];
 
 export default function GalleryPage() {
