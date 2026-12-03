@@ -1,26 +1,699 @@
 @import "tailwindcss";
 
+/* ========================================
+   CRAVE DESIGN SYSTEM
+======================================== */
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #ede0ff;
+  --foreground: #30213d;
+
+  /* Purple branding */
+  --crave-purple-deep: #3b0764;
+  --crave-purple-dark: #581c87;
+  --crave-purple: #7e22ce;
+  --crave-purple-bright: #9333ea;
+  --crave-lavender: #d8b4fe;
+  --crave-purple-light: #ede0ff;
+
+  /* Navbar colors */
+  --crave-navbar-edge: #a78bce;
+  --crave-navbar-center: #b99bdc;
+
+  /* Emerald green accents */
+  --crave-green-dark: #047857;
+  --crave-green: #10b981;
+  --crave-green-bright: #34d399;
+  --crave-green-light: #d1fae5;
+
+  /* Surfaces */
+  --crave-white: #ffffff;
+  --crave-border: #d8b4fe;
+  --crave-muted: #786b85;
+
+  /* Shadows */
+  --shadow-soft: 0 4px 20px rgba(88, 28, 135, 0.08);
+  --shadow-card: 0 8px 30px rgba(88, 28, 135, 0.12);
+  --shadow-hover: 0 14px 40px rgba(88, 28, 135, 0.2);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+
+  --color-crave-purple: var(--crave-purple);
+  --color-crave-purple-dark: var(--crave-purple-dark);
+  --color-crave-lavender: var(--crave-lavender);
+  --color-crave-green: var(--crave-green);
+  --color-crave-green-dark: var(--crave-green-dark);
+
+  --font-sans: Arial, Helvetica, sans-serif;
+  --font-mono: monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* ========================================
+   BASE STYLES
+======================================== */
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+  color-scheme: light;
 }
 
 body {
+  margin: 0;
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--crave-green-light);
+  color: var(--crave-purple-dark);
+}
+
+a,
+button,
+summary {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  outline: 3px solid var(--crave-green-dark);
+  outline-offset: 5px;
+}
+
+button,
+summary {
+  cursor: pointer;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+/* ========================================
+   GLOBAL PAGE BACKGROUND
+======================================== */
+
+.crave-background {
+  position: relative;
+  isolation: isolate;
+
+  background:
+    radial-gradient(
+      ellipse at 0% 10%,
+      rgba(168, 85, 247, 0.22),
+      transparent 45%
+    ),
+    radial-gradient(
+      ellipse at 100% 85%,
+      rgba(16, 185, 129, 0.15),
+      transparent 40%
+    ),
+    linear-gradient(
+      135deg,
+      #e9d5ff 0%,
+      #f3e8ff 45%,
+      #ddd0fc 100%
+    );
+}
+
+/* ========================================
+   NAVBAR
+======================================== */
+
+.crave-navbar {
+  background: linear-gradient(
+    110deg,
+    var(--crave-navbar-edge) 0%,
+    var(--crave-navbar-center) 50%,
+    var(--crave-navbar-edge) 100%
+  );
+
+  border-bottom: 1px solid rgba(88, 28, 135, 0.15);
+
+  box-shadow:
+    0 4px 20px rgba(88, 28, 135, 0.12),
+    0 1px 4px rgba(88, 28, 135, 0.06);
+}
+
+/* Desktop navigation links */
+
+.crave-nav-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 0;
+  color: #3b0764;
+  transition: color 200ms ease;
+}
+
+.crave-nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: 3px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  border-radius: 999px;
+  background: #34d399;
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 250ms ease;
+}
+
+.crave-nav-link:hover,
+.crave-nav-link:focus-visible {
+  color: #34d399;
+}
+
+.crave-nav-link:hover::after,
+.crave-nav-link:focus-visible::after {
+  transform: scaleX(1);
+}
+
+/* ========================================
+   MOBILE NAVIGATION
+======================================== */
+
+.crave-mobile-menu {
+  background: linear-gradient(
+    145deg,
+    #581c87,
+    #3b0764
+  );
+
+  border: 1px solid rgba(216, 180, 254, 0.25);
+
+  box-shadow: 0 15px 40px rgba(59, 7, 100, 0.3);
+}
+
+.crave-mobile-link {
+  display: block;
+  padding: 12px 16px;
+  border-radius: 12px;
+
+  color: #f3e8ff;
+  font-weight: 600;
+
+  transition:
+    background 200ms ease,
+    color 200ms ease;
+}
+
+.crave-mobile-link:hover,
+.crave-mobile-link:focus-visible {
+  background: rgba(255, 255, 255, 0.1);
+  color: #6ee7b7;
+}
+
+.crave-mobile-menu a:focus-visible {
+  outline-color: var(--crave-green-bright);
+  outline-offset: -3px;
+}
+
+/* ========================================
+   REUSABLE BUTTONS
+======================================== */
+
+.crave-button-primary,
+.crave-button-green {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+  padding: 13px 24px;
+
+  border-radius: 999px;
+
+  font-weight: 700;
+  font-size: 0.9rem;
+
+  transition:
+    transform 200ms ease,
+    box-shadow 200ms ease,
+    filter 200ms ease;
+}
+
+/* Purple button */
+
+.crave-button-primary {
+  color: white;
+
+  background: linear-gradient(
+    135deg,
+    var(--crave-purple),
+    var(--crave-purple-bright)
+  );
+
+  box-shadow: 0 5px 18px rgba(126, 34, 206, 0.25);
+}
+
+/* Green button */
+
+.crave-button-green {
+  color: #2e1065;
+
+  background: linear-gradient(
+    135deg,
+    #6ee7b7,
+    #34d399
+  );
+
+  box-shadow: 0 5px 18px rgba(16, 185, 129, 0.25);
+}
+
+@media (hover: hover) {
+  .crave-button-primary:hover,
+  .crave-button-green:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.06);
+    box-shadow: 0 8px 24px rgba(88, 28, 135, 0.22);
+  }
+}
+
+.crave-button-primary:active,
+.crave-button-green:active {
+  transform: translateY(0);
+}
+
+/* ========================================
+   REUSABLE CARDS
+======================================== */
+
+.crave-card {
+  background: linear-gradient(
+    145deg,
+    #f5edff,
+    #ede0ff
+  );
+
+  border: 1px solid rgba(168, 85, 247, 0.22);
+  border-radius: 24px;
+
+  box-shadow: var(--shadow-card);
+
+  transition:
+    transform 250ms ease,
+    box-shadow 250ms ease,
+    border-color 250ms ease;
+}
+
+@media (hover: hover) {
+  .crave-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-hover);
+    border-color: rgba(16, 185, 129, 0.5);
+  }
+}
+
+/* Dark purple card variation */
+
+.crave-card-dark {
+  background: linear-gradient(
+    145deg,
+    #7e22ce,
+    #581c87
+  );
+
+  color: #ffffff;
+
+  border: 1px solid rgba(216, 180, 254, 0.2);
+  border-radius: 24px;
+
+  box-shadow: var(--shadow-card);
+
+  transition:
+    transform 250ms ease,
+    box-shadow 250ms ease;
+}
+
+@media (hover: hover) {
+  .crave-card-dark:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-hover);
+  }
+}
+
+/* ========================================
+   SECTION HEADINGS
+======================================== */
+
+.crave-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  color: var(--crave-green-dark);
+
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.crave-eyebrow::before {
+  content: "";
+
+  width: 22px;
+  height: 2px;
+
+  border-radius: 999px;
+  background: var(--crave-green);
+}
+
+.crave-heading {
+  color: var(--crave-purple-dark);
+
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 1.15;
+}
+
+.crave-gradient-text {
+  background: linear-gradient(
+    110deg,
+    #581c87,
+    #9333ea
+  );
+
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.crave-divider {
+  width: 64px;
+  height: 4px;
+
+  border-radius: 999px;
+
+  background: linear-gradient(
+    90deg,
+    #9333ea,
+    #34d399
+  );
+}
+
+/* ========================================
+   NEW ITEM BADGE
+======================================== */
+
+.crave-new-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+
+  padding: 5px 12px;
+  border-radius: 999px;
+
+  background: var(--crave-green-light);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  color: var(--crave-green-dark);
+
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+
+  box-shadow: 0 2px 10px rgba(16, 185, 129, 0.12);
+}
+
+.crave-new-badge::before {
+  content: "";
+
+  width: 6px;
+  height: 6px;
+
+  border-radius: 50%;
+  background: var(--crave-green);
+}
+
+/* ========================================
+   FOOTER
+======================================== */
+
+.crave-footer {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  background: linear-gradient(
+    135deg,
+    #3b0764,
+    #581c87,
+    #3b0764
+  );
+
+  color: #f3e8ff;
+}
+
+.crave-footer::before {
+  content: "";
+  position: absolute;
+
+  top: -100px;
+  right: -100px;
+  z-index: -1;
+
+  width: 300px;
+  height: 300px;
+
+  border-radius: 50%;
+
+  background: rgba(168, 85, 247, 0.15);
+  filter: blur(80px);
+
+  pointer-events: none;
+}
+
+.crave-footer::after {
+  content: "";
+  position: absolute;
+
+  bottom: -100px;
+  left: -100px;
+  z-index: -1;
+
+  width: 250px;
+  height: 250px;
+
+  border-radius: 50%;
+
+  background: rgba(52, 211, 153, 0.1);
+  filter: blur(80px);
+
+  pointer-events: none;
+}
+
+/* ========================================
+   ANIMATION KEYFRAMES
+======================================== */
+
+@keyframes crave-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes crave-enter {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes crave-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes crave-shimmer {
+  0% {
+    transform: translateX(-150%) skewX(-20deg);
+  }
+
+  100% {
+    transform: translateX(350%) skewX(-20deg);
+  }
+}
+
+@keyframes crave-glow {
+  0%,
+  100% {
+    opacity: 0.4;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.7;
+    transform: scale(1.08);
+  }
+}
+
+@keyframes crave-menu-open {
+  from {
+    opacity: 0;
+    transform: translateY(-8px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ========================================
+   ANIMATION UTILITIES
+======================================== */
+
+.crave-fade-up {
+  animation: crave-fade-up 600ms ease both;
+}
+
+.crave-enter {
+  animation: crave-enter 750ms ease-out both;
+}
+
+.crave-float {
+  animation: crave-float 5s ease-in-out infinite;
+}
+
+.crave-glow {
+  animation: crave-glow 7s ease-in-out infinite;
+}
+
+.crave-delay-1 {
+  animation-delay: 150ms;
+}
+
+.crave-delay-2 {
+  animation-delay: 300ms;
+}
+
+.crave-delay-3 {
+  animation-delay: 450ms;
+}
+
+.crave-delay-4 {
+  animation-delay: 600ms;
+}
+
+.crave-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.crave-shimmer::after {
+  content: "";
+  position: absolute;
+
+  inset: 0;
+  width: 35%;
+
+  pointer-events: none;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.25),
+    transparent
+  );
+
+  animation: crave-shimmer 1s ease-out 1.2s both;
+}
+
+details[open] .crave-mobile-menu {
+  animation: crave-menu-open 200ms ease-out both;
+}
+
+/* ========================================
+   SCROLLBAR
+======================================== */
+
+html {
+  scrollbar-width: thin;
+  scrollbar-color: #a78bce #ede0ff;
+}
+
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #ede0ff;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #a78bce;
+  border: 2px solid #ede0ff;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #7e22ce;
+}
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .crave-fade-up,
+  .crave-enter,
+  .crave-float,
+  .crave-glow,
+  .crave-shimmer::after,
+  details[open] .crave-mobile-menu {
+    animation: none;
+  }
+
+  .crave-card,
+  .crave-card-dark,
+  .crave-nav-link,
+  .crave-nav-link::after,
+  .crave-mobile-link,
+  .crave-button-primary,
+  .crave-button-green {
+    transition: none;
+  }
+
+  .crave-card:hover,
+  .crave-card-dark:hover,
+  .crave-button-primary:hover,
+  .crave-button-green:hover {
+    transform: none;
+  }
+
+  .crave-shimmer::after {
+    display: none;
+  }
 }

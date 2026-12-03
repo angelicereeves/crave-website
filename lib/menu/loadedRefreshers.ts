@@ -216,13 +216,13 @@ export const loadedRefreshers: MenuCategory = {
       name: "The Lauren",
       description:
         "Raspberry tea, coconut, blue razz, raspberry, blackberry, pina colada, cranberry aloe",
-      tags: ["Pomegranete B12"],
+      tags: ["Pomegranate B12"],
     },
     {
       name: "Passion Kisses",
       description:
         "Raspberry tea, strawberry, melon, tropical fruit, cranberry aloe",
-      tags: ["Pomegranete B12"],
+      tags: ["Pomegranate B12"],
     },
   ],
 };

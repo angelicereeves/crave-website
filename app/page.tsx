@@ -2,9 +2,14 @@ import Image from "next/image";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-white">
-      {/* Hero */}
+    <div className="min-h-screen">
+
+      {/* =================================
+          HERO
+      ================================= */}
+
       <section className="relative overflow-hidden px-6 py-24 text-white">
+
         {/* Background Image */}
         <Image
           src="/cravecover.jpeg"
@@ -19,6 +24,7 @@ export default function Home() {
 
         {/* Content */}
         <div className="relative z-10 mx-auto flex max-w-5xl flex-col items-center text-center">
+
           {/* Big Logo */}
           <Image
             src="/cravelogo.png"
@@ -44,6 +50,7 @@ export default function Home() {
           </p>
 
           <div className="mt-10 flex flex-col gap-4 sm:flex-row">
+
             <a
               href="/menu"
               className="inline-flex items-center justify-center rounded-2xl bg-emerald-500 px-7 py-3 text-sm font-semibold text-purple-900 shadow-lg transition hover:bg-emerald-400"
@@ -57,38 +64,238 @@ export default function Home() {
             >
               Text to Order
             </a>
+
           </div>
         </div>
       </section>
 
-      {/* Hours of Operation */}
-      <section className="bg-white px-6 py-16">
-        <div className="mx-auto max-w-4xl text-center">
-          <h2 className="text-3xl font-extrabold text-purple-900">
-            Hours of Operation
-          </h2>
+      {/* =================================
+          HOURS OF OPERATION
+      ================================= */}
 
-          <div className="mt-8 grid gap-6 sm:grid-cols-2">
-            <div className="rounded-2xl bg-emerald-50 p-6 shadow-sm">
-              <p className="text-lg font-semibold text-purple-900">
-                Monday – Friday
-              </p>
-              <p className="mt-2 text-xl font-bold text-emerald-600">
-                7:00 AM – 5:00 PM
-              </p>
+      <section className="relative isolate overflow-hidden bg-gradient-to-br from-[#c5addf] via-[#e4d5f5] to-[#cbb5e5] px-6 py-16 sm:py-20">
+
+        {/* Animated Purple Background Glow */}
+        <div
+          aria-hidden="true"
+          className="crave-glow pointer-events-none absolute -left-32 -top-32 -z-10 h-96 w-96 rounded-full bg-purple-500/20 blur-[100px]"
+        />
+
+        {/* Animated Green Background Glow */}
+        <div
+          aria-hidden="true"
+          className="crave-glow pointer-events-none absolute -bottom-40 -right-24 -z-10 h-96 w-96 rounded-full bg-emerald-400/30 blur-[100px]"
+        />
+
+        {/* Decorative Background Circles */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -left-24 top-16 -z-10 h-64 w-64 rounded-full border border-purple-500/15"
+        />
+
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -left-12 top-28 -z-10 h-40 w-40 rounded-full border border-purple-500/15"
+        />
+
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -bottom-20 -right-20 -z-10 h-72 w-72 rounded-full border border-emerald-600/20"
+        />
+
+        {/* Top Accent Line */}
+        <div
+          aria-hidden="true"
+          className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-purple-500 via-emerald-400 to-purple-500"
+        />
+
+        <div className="mx-auto max-w-4xl">
+
+          {/* =================================
+              SECTION HEADING
+          ================================= */}
+
+          <div className="crave-enter flex flex-col items-center text-center">
+
+            {/* Floating Clock Icon */}
+            <div className="crave-float mb-5 flex h-16 w-16 items-center justify-center rounded-2xl border border-emerald-300 bg-gradient-to-br from-emerald-100 to-emerald-300 text-emerald-800 shadow-[0_8px_25px_rgba(16,185,129,0.2)]">
+
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.8"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 2" />
+              </svg>
+
             </div>
 
-            <div className="rounded-2xl bg-emerald-50 p-6 shadow-sm">
-              <p className="text-lg font-semibold text-purple-900">
-                Saturday – Sunday
-              </p>
-              <p className="mt-2 text-xl font-bold text-emerald-600">
-                8:00 AM – 4:00 PM
-              </p>
-            </div>
+            <h2 className="text-3xl font-extrabold tracking-tight text-purple-950 sm:text-4xl">
+              Hours of Operation
+            </h2>
+
+            {/* Decorative Underline */}
+            <div
+              aria-hidden="true"
+              className="mt-4 h-1 w-20 rounded-full bg-gradient-to-r from-purple-600 to-emerald-500"
+            />
+
           </div>
+
+          {/* =================================
+              HOURS CARDS
+          ================================= */}
+
+          <div className="mt-10 grid gap-5 sm:grid-cols-2 sm:gap-6">
+
+            {/* =================================
+                WEEKDAY CARD
+            ================================= */}
+
+            <div className="crave-enter crave-delay-1">
+
+              <article className="group relative isolate flex h-full flex-col items-center overflow-hidden rounded-[26px] border border-purple-400/40 bg-[#eee2fa] px-6 py-8 text-center shadow-[0_8px_25px_rgba(88,28,135,0.1)] transition-all duration-500 hover:border-emerald-400 hover:shadow-[0_12px_35px_rgba(16,185,129,0.2)] motion-safe:hover:-translate-y-2 sm:py-10">
+
+                {/* Green Hover Background */}
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-br from-emerald-100 via-emerald-50 to-emerald-200 opacity-0 transition-opacity duration-500 group-hover:opacity-100 motion-reduce:transition-none"
+                />
+
+                {/* Top Accent */}
+                <div
+                  aria-hidden="true"
+                  className="absolute inset-x-0 top-0 h-1 bg-purple-400 transition-colors duration-500 group-hover:bg-emerald-500"
+                />
+
+                {/* Calendar Icon */}
+                <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-purple-200 text-purple-800 transition-all duration-500 group-hover:bg-emerald-200 group-hover:text-emerald-800 motion-safe:group-hover:rotate-6 motion-safe:group-hover:scale-110">
+
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="27"
+                    height="27"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.8"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
+                  >
+                    <rect x="3" y="5" width="18" height="16" rx="2" />
+                    <path d="M16 3v4M8 3v4M3 10h18" />
+                    <path d="M8 14h2M14 14h2M8 17h2" />
+                  </svg>
+
+                </div>
+
+                {/* Days */}
+                <h3 className="text-lg font-bold text-purple-950 transition-colors duration-300 group-hover:text-emerald-950 sm:text-xl">
+                  Monday – Friday
+                </h3>
+
+                {/* Divider */}
+                <div
+                  aria-hidden="true"
+                  className="my-5 h-px w-16 bg-purple-300 transition-all duration-500 group-hover:w-24 group-hover:bg-emerald-400"
+                />
+
+                {/* Hours */}
+                <p className="text-2xl font-extrabold tracking-tight text-emerald-700 sm:text-3xl">
+                  7:00 AM – 5:00 PM
+                </p>
+
+              </article>
+            </div>
+
+            {/* =================================
+                WEEKEND CARD
+            ================================= */}
+
+            <div className="crave-enter crave-delay-2">
+
+              <article className="group relative isolate flex h-full flex-col items-center overflow-hidden rounded-[26px] border border-purple-400/40 bg-[#eee2fa] px-6 py-8 text-center shadow-[0_8px_25px_rgba(88,28,135,0.1)] transition-all duration-500 hover:border-emerald-400 hover:shadow-[0_12px_35px_rgba(16,185,129,0.2)] motion-safe:hover:-translate-y-2 sm:py-10">
+
+                {/* Green Hover Background */}
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-br from-emerald-100 via-emerald-50 to-emerald-200 opacity-0 transition-opacity duration-500 group-hover:opacity-100 motion-reduce:transition-none"
+                />
+
+                {/* Top Accent */}
+                <div
+                  aria-hidden="true"
+                  className="absolute inset-x-0 top-0 h-1 bg-purple-400 transition-colors duration-500 group-hover:bg-emerald-500"
+                />
+
+                {/* Weekend Sun Icon */}
+                <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-purple-200 text-purple-800 transition-all duration-500 group-hover:bg-emerald-200 group-hover:text-emerald-800 motion-safe:group-hover:rotate-12 motion-safe:group-hover:scale-110">
+
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="28"
+                    height="28"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.8"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
+                  >
+                    <circle cx="12" cy="12" r="4" />
+                    <path d="M12 2v2M12 20v2" />
+                    <path d="m4.93 4.93 1.42 1.42" />
+                    <path d="m17.65 17.65 1.42 1.42" />
+                    <path d="M2 12h2M20 12h2" />
+                    <path d="m4.93 19.07 1.42-1.42" />
+                    <path d="m17.65 6.35 1.42-1.42" />
+                  </svg>
+
+                </div>
+
+                {/* Days */}
+                <h3 className="text-lg font-bold text-purple-950 transition-colors duration-300 group-hover:text-emerald-950 sm:text-xl">
+                  Saturday – Sunday
+                </h3>
+
+                {/* Divider */}
+                <div
+                  aria-hidden="true"
+                  className="my-5 h-px w-16 bg-purple-300 transition-all duration-500 group-hover:w-24 group-hover:bg-emerald-400"
+                />
+
+                {/* Hours */}
+                <p className="text-2xl font-extrabold tracking-tight text-emerald-700 sm:text-3xl">
+                  8:00 AM – 4:00 PM
+                </p>
+
+              </article>
+            </div>
+
+          </div>
+
+          {/* Decorative Bottom Detail */}
+          <div
+            aria-hidden="true"
+            className="mt-10 flex items-center justify-center gap-2"
+          >
+            <span className="h-1.5 w-1.5 rounded-full bg-purple-500/50" />
+            <span className="h-2 w-2 rounded-full bg-emerald-500" />
+            <span className="h-1.5 w-1.5 rounded-full bg-purple-500/50" />
+          </div>
+
         </div>
       </section>
-    </main>
+    </div>
   );
 }
