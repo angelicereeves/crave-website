@@ -15,13 +15,13 @@ export const proteinTreats: MenuCategory = {
       name: "Basic Acai",
       description:
         "Almond granola, strawberries, blueberries, banana, and honey.",
-      tags: ["Protien Bowls"],
+      tags: ["Protein Bowls"],
     },
     {
       name: "Loaded Acai",
       description:
         "Almond granola, strawberries, blueberries, banana, honey, chia seeds, coconut flakes, and sliced almonds.",
-      tags: ["Protien Bowls"],
+      tags: ["Protein Bowls"],
     },
     {
       name: "Berry Blast*",
