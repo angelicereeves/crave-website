@@ -7,6 +7,87 @@ export const specials: MenuCategory = {
 
   items: [
     // =========================
+    // 🎅 12 DRINKS OF CRAVEMAS — TEAS
+    // =========================
+    {
+      name: "Northern Lights",
+      description:
+        "Raspberry tea, green apple, layered grape, pomegranate B12, cranberry aloe.",
+      tags: ["Tea", "Refresher", "Cravemas", "December"],
+    },
+    {
+      name: "Jingle Bell Juice",
+      description:
+        "Raspberry tea, strawberry, watermelon, pomegranate B12, cranberry aloe.",
+      tags: ["Tea", "Refresher", "Cravemas", "December"],
+    },
+    {
+      name: "Sleigh All Day",
+      description:
+        "Peach tea, cherry lime, peach, coconut, orange B12, mango aloe, peach ring.",
+      tags: ["Tea", "Refresher", "Cravemas", "December"],
+    },
+    {
+      name: "Bad Santa",
+      description:
+        "Raspberry tea, orange B12, cranberry, orange, tropical fruit, mango aloe.",
+      tags: ["Tea", "Refresher", "Cravemas", "December"],
+    },
+    {
+      name: "Sugar Plum",
+      description:
+        "Original tea, lemon B12, blackberry, cucumber, cranberry aloe.",
+      tags: ["Tea", "Refresher", "Cravemas", "December"],
+    },
+    {
+      name: "Gnome for the Holidays",
+      description:
+        "Lemon tea, watermelon, cucumber, cranberry, cranberry aloe.",
+      tags: ["Tea", "Refresher", "Cravemas", "December"],
+    },
+    {
+      name: "Run Run Rudolph",
+      description:
+        "Lemon tea, lemon B12, rainbow candy, cherry lime, cranberry aloe.",
+      tags: ["Tea", "Refresher", "Cravemas", "December"],
+    },
+    {
+      name: "Blue Christmas",
+      description:
+        "Raspberry tea, blue raspberry, pineapple, pomegranate B12, cranberry aloe.",
+      tags: ["Tea", "Refresher", "Cravemas", "December"],
+    },
+    {
+      name: "Reindeer Kisses",
+      description:
+        "Peach tea, tropical B12, piña colada, razz, mango aloe.",
+      tags: ["Tea", "Refresher", "Cravemas", "December"],
+    },
+    {
+      name: "Frost-Tea",
+      description:
+        "Lemon tea, lemon B12, blue razz, razz, lemonade, cranberry aloe.",
+      tags: ["Tea", "Refresher", "Cravemas", "December"],
+    },
+    
+
+    // =========================
+    // 🎅 12 DRINKS OF CRAVEMAS — SHAKES
+    // =========================
+    {
+      name: "Santa’s Cookies",
+      description:
+        "Vanilla and cookies n cream protein, SF chocolate rim, cookie bits, chocolate chips.",
+      tags: ["Shake", "Cravemas", "December"],
+    },
+    {
+      name: "The Nutcracker",
+      description:
+        "Praline, dulce, and vanilla protein, cinnamon, walnuts.",
+      tags: ["Shake", "Cravemas", "December"],
+    },
+
+    // =========================
     // 🎄 DECEMBER SPECIALS — REFRESHERS
     // =========================
     {

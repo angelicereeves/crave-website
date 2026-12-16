@@ -6,7 +6,87 @@ import type { MenuCategory } from "@/lib/menu";
 
 function getTagStyles(tag: string) {
   switch (tag.trim().toLowerCase()) {
-    /* Shake Categories */
+    /* =================================
+       DRINK TYPES
+    ================================= */
+
+    case "tea":
+      return "border-green-300 bg-green-100 text-green-800";
+
+    case "refresher":
+      return "border-cyan-300 bg-cyan-100 text-cyan-800";
+
+    case "shake":
+      return "border-violet-300 bg-violet-100 text-violet-800";
+
+    /* =================================
+       HOLIDAY SPECIALS
+    ================================= */
+
+    case "cravemas":
+    case "christmas":
+      return "border-red-300 bg-red-100 text-red-800";
+
+    /* =================================
+       SEASONAL SPECIALS
+    ================================= */
+
+    case "winter":
+      return "border-sky-300 bg-sky-100 text-sky-800";
+
+    case "spring":
+      return "border-pink-300 bg-pink-100 text-pink-800";
+
+    case "summer":
+      return "border-yellow-300 bg-yellow-100 text-yellow-800";
+
+    case "fall":
+    case "autumn":
+      return "border-orange-300 bg-orange-100 text-orange-800";
+
+    /* =================================
+       MONTHLY SPECIALS
+    ================================= */
+
+    case "january":
+      return "border-blue-300 bg-blue-100 text-blue-800";
+
+    case "february":
+      return "border-rose-300 bg-rose-100 text-rose-800";
+
+    case "march":
+      return "border-emerald-300 bg-emerald-100 text-emerald-800";
+
+    case "april":
+      return "border-fuchsia-300 bg-fuchsia-100 text-fuchsia-800";
+
+    case "may":
+      return "border-lime-300 bg-lime-100 text-lime-800";
+
+    case "june":
+      return "border-teal-300 bg-teal-100 text-teal-800";
+
+    case "july":
+      return "border-red-300 bg-red-100 text-red-800";
+
+    case "august":
+      return "border-yellow-300 bg-yellow-100 text-yellow-800";
+
+    case "september":
+      return "border-orange-300 bg-orange-100 text-orange-800";
+
+    case "october":
+      return "border-purple-300 bg-purple-100 text-purple-800";
+
+    case "november":
+      return "border-stone-300 bg-stone-200 text-stone-800";
+
+    case "december":
+      return "border-amber-300 bg-amber-100 text-amber-800";
+
+    /* =================================
+       SHAKE CATEGORIES
+    ================================= */
 
     case "chocolate":
       return "border-pink-300 bg-pink-100 text-pink-800";
@@ -23,7 +103,9 @@ function getTagStyles(tag: string) {
     case "coffee":
       return "border-stone-300 bg-stone-200 text-stone-800";
 
-    /* Loaded Refresher B12 Flavors */
+    /* =================================
+       LOADED REFRESHER B12 FLAVORS
+    ================================= */
 
     case "tropical b12":
       return "border-teal-300 bg-teal-100 text-teal-800";
@@ -42,7 +124,9 @@ function getTagStyles(tag: string) {
     case "lemon b12":
       return "border-yellow-300 bg-yellow-100 text-yellow-800";
 
-    /* Default Tag */
+    /* =================================
+       DEFAULT TAG
+    ================================= */
 
     default:
       return "border-purple-300/60 bg-purple-100 text-purple-800";
