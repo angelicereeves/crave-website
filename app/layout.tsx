@@ -219,6 +219,41 @@ export default function RootLayout({
 
           <div className="mx-auto max-w-6xl px-6 py-10 text-center">
 
+            {/* Allergen Notice */}
+            <div className="mx-auto mb-7 max-w-2xl rounded-xl border border-purple-400/30 bg-purple-400/10 px-5 py-4">
+              <div className="mb-2 flex items-center justify-center gap-2 text-amber-300">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z" />
+                  <line x1="12" y1="9" x2="12" y2="13" />
+                  <line x1="12" y1="17" x2="12.01" y2="17" />
+                </svg>
+
+                <h2 className="text-sm font-bold uppercase tracking-wider">
+                  Allergen Notice
+                </h2>
+              </div>
+
+              <p className="text-sm leading-relaxed text-purple-100">
+                Our products are made using ingredients that include{" "}
+                <strong className="font-bold text-white">
+                  eggs, nuts, and soy.
+                </strong>{" "}
+                If you have a food allergy or dietary sensitivity, please inform
+                our staff before placing your order.
+              </p>
+            </div>
+
             {/* Original Footer Information */}
             <p className="text-sm font-semibold leading-relaxed text-purple-100">
               © {new Date().getFullYear()} Crave Nutrition & Health

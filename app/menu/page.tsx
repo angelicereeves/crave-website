@@ -170,6 +170,50 @@ export default function MenuPage() {
 
         <div className="crave-enter mx-auto max-w-5xl">
 
+          {/* Allergen Notice */}
+          <aside
+            aria-labelledby="allergen-heading"
+            className="mb-6 flex items-start gap-4 rounded-2xl border border-purple-400/40 bg-purple-100 px-5 py-4 shadow-sm sm:px-6 sm:py-5"
+          >
+            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-amber-100 text-amber-700">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="22"
+                height="22"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z" />
+                <line x1="12" y1="9" x2="12" y2="13" />
+                <line x1="12" y1="17" x2="12.01" y2="17" />
+              </svg>
+            </div>
+
+            <div>
+              <h2
+                id="allergen-heading"
+                className="text-sm font-extrabold uppercase tracking-wider text-purple-950"
+              >
+                Allergen Notice
+              </h2>
+
+              <p className="mt-1.5 text-sm leading-relaxed text-purple-900 sm:text-base">
+                Our products are made using ingredients that include{" "}
+                <strong className="font-extrabold">
+                  eggs, nuts, and soy.
+                </strong>{" "}
+                If you have a food allergy or dietary sensitivity, please inform
+                our staff before placing your order.
+              </p>
+            </div>
+          </aside>
+
+
           <div className="relative isolate overflow-hidden rounded-[28px] border border-purple-400/30 bg-gradient-to-br from-purple-300 via-purple-200 to-purple-300 p-5 shadow-[0_8px_30px_rgba(88,28,135,0.12)] sm:p-7">
 
             {/* Decorative Background */}
